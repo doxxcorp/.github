@@ -14,8 +14,7 @@
 
 | Repo | Description |
 |------|-------------|
-| **[a0x13](https://github.com/doxxcorp/a0x13)** | Production portal and ops dashboard |
-| **[doxx-www](https://github.com/doxxcorp/doxx-www)** | Go web server + React SPA — next-gen portal (dev-a0x13.doxx.net) |
+| **[doxx-www](https://github.com/doxxcorp/doxx-www)** | Go web server + React SPA — doxx.net web portal and landing page |
 | **[clients](https://github.com/doxxcorp/clients)** | iOS, macOS, and Android apps |
 | **[dn-config](https://github.com/doxxcorp/dn-config)** | Config API (setup.doxx.net + config.doxx.net) |
 
