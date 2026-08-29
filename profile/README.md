@@ -1,5 +1,9 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/doxx/doxx.net/main/assets/imagotype-white-512.png" alt="doxx.net" width="300">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/doxxcorp/doxx-skills/main/assets/logo-light.png">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/doxxcorp/doxx-skills/main/assets/logo-dark.png">
+    <img alt="doxx.net" src="https://raw.githubusercontent.com/doxxcorp/doxx-skills/main/assets/logo-dark.png" width="220">
+  </picture>
 </p>
 
 <h3 align="center">Freedom and Privacy by Design</h3>
